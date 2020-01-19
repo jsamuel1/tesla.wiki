@@ -28,6 +28,9 @@ lvm_group: ivg
 amap/bmap are mapped by check-map-symlink via etc/runit/1 to /var/etc/maps.
 newest is mapped before mounting.
 
+deploy/ contains iasImage-bank_a/b and ice-elk-spi.bin
+deploy/ice-updater -- phone home for a firmware update
+
 sentinal files created for GUI, based on scripts:
 /usr/bin/is-development-car
 /var/run/is-development
