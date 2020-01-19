@@ -1,9 +1,16 @@
-USBDebugSearch
-USB Firmware Upgrade?
-DEVBUILD / GUI_developerMode ?
+#USBDebugSearch
+* What is this?
+
+#USB Firmware Upgrade
+* Filename:  tesla_map_update_??.ssq*
+* Can't have TeslaCam folder
+* ssq = squashfs file
+
+#GUI_developerMode 
+DEVBUILD string?
 
 libQTCarGui.so strings:
-FROM:
+```
 PLEASE ENTER ACCESS CODE
 1accessCodeEntered()
 InnerSpacing:30,10
@@ -16,3 +23,9 @@ performance
 Name Your Vehicle
 about/sketch.png
 black50
+```
+
+Followup: 
+* 1accessCodeEntered()
+
+
